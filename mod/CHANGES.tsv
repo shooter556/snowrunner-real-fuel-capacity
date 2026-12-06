@@ -101,7 +101,7 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\classes\trucks\freightliner_m916a1.xml	200->380	
 [media]\classes\trucks\gmc_9500.xml	240->760	
 [media]\classes\trucks\hummer_h2.xml	80->120	
-[media]\classes\trucks\international_fleetstar_f2070a.xml	240->380	
+[media]\classes\trucks\international_fleetstar_f2070a.xml	240->640	
 [media]\classes\trucks\international_loadstar_1700.xml	130->190	
 [media]\classes\trucks\international_paystar_5070.xml	240->380	
 [media]\classes\trucks\international_scout_800.xml	72->90	
