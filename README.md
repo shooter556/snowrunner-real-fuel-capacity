@@ -72,7 +72,8 @@ python3 tools/install.py -p "<游戏目录>/preload/paks/client/initial.pak" -r
 ### 致谢与声明
 
 - 部分原版车辆数据参考了 ElfVierzhen 的旧 mod “Fuel capacities based on real data” v1.7（`data/sources/elfvierzhen_v1.7.csv`）。
-- 游戏文件版权归 Saber Interactive / Focus Entertainment 所有。本项目是非官方的爱好者 mod，使用风险自负，修改前请务必备份。
+- 脚本和数据以 [MIT 协议](LICENSE) 发布；`mod/` 下的 XML 是修改过的游戏文件，版权归 Saber Interactive / Focus Entertainment 所有，不在 MIT 协议范围内。
+- 本项目是非官方的爱好者 mod，使用风险自负，修改前请务必备份。
 
 ---
 
@@ -144,4 +145,5 @@ python3 tools/install.py -p "<game dir>/preload/paks/client/initial.pak" -r
 ### Credits & disclaimer
 
 - Some base-game values reference ElfVierzhen's older mod "Fuel capacities based on real data" v1.7 (`data/sources/elfvierzhen_v1.7.csv`).
-- Game files are copyright Saber Interactive / Focus Entertainment. This is an unofficial fan mod; use at your own risk and always keep a backup.
+- Scripts and data are released under the [MIT License](LICENSE). The XML files under `mod/` are modified game files, copyright Saber Interactive / Focus Entertainment, and are not covered by the MIT License.
+- This is an unofficial fan mod; use at your own risk and always keep a backup.
