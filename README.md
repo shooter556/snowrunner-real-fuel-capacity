@@ -15,7 +15,7 @@
 
 ### 改了什么
 
-- **车辆油箱**：120 辆车中 84 辆增大，36 辆保持原值。
+- **车辆油箱**：120 辆车中 83 辆增大，37 辆保持原值。
   - 取真实原型车的**最大配置**（含副油箱）。
   - 真实值小于或等于原版的，保持原版不变（不缩小油箱）。
   - 完全没有真实原型的虚构车辆，保持原版不变。
@@ -91,7 +91,7 @@ Changes the fuel capacity of every SnowRunner truck, plus jerrycan addons, fuel/
 
 ### What changes
 
-- **Truck fuel tanks**: 84 of 120 trucks get bigger tanks; 36 keep the vanilla value.
+- **Truck fuel tanks**: 83 of 120 trucks get bigger tanks; 37 keep the vanilla value.
   - Uses the real prototype's **largest factory configuration** (auxiliary tanks included).
   - If the real value is lower than or equal to vanilla, vanilla is kept (no tank gets smaller).
   - Fictional trucks with no real prototype keep the vanilla value.
