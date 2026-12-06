@@ -100,7 +100,7 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\classes\trucks\kolob_74941.xml	340->1210	
 [media]\classes\trucks\navistar_5000mv.xml	340->760	
 [media]\classes\trucks\pacific_p12w.xml	350->760	
-[media]\classes\trucks\pacific_p16.xml	300->760	
+[media]\classes\trucks\pacific_p16.xml	300->380	
 [media]\classes\trucks\royal_bm17.xml	280->750	
 [media]\classes\trucks\step_310e.xml	220->340	
 [media]\classes\trucks\tayga_6436.xml	330->500	
