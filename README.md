@@ -64,11 +64,6 @@ python3 tools/install.py -p "<游戏目录>/preload/paks/client/initial.pak" -r
 | `data/sources/` | 调研原始数据、原版数值导出、旧 mod 数据 |
 | `tools/` | 生成和安装脚本 |
 
-### 待完善
-
-- 可信度为 `low` / `estimate` 的车辆还需要更好的资料，欢迎提 Issue / PR 并附上来源。
-- 发布到 mod.io。
-
 ### 致谢与声明
 
 - 部分原版车辆数据参考了 ElfVierzhen 的旧 mod “Fuel capacities based on real data” v1.7（`data/sources/elfvierzhen_v1.7.csv`）。
@@ -136,11 +131,6 @@ python3 tools/install.py -p "<game dir>/preload/paks/client/initial.pak" -r
 | `data/addons.csv` | Addons/trailers: vanilla, applied value, full-load mass, reasoning |
 | `data/sources/` | Raw research data, vanilla value exports, data from the older mod |
 | `tools/` | Build and install scripts |
-
-### TODO
-
-- Trucks with `low` / `estimate` confidence need better data. Issues and PRs with sources are welcome.
-- Publish on mod.io.
 
 ### Credits & disclaimer
 
