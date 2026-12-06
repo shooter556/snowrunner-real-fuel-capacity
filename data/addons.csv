@@ -1,0 +1,155 @@
+file,category,vanilla_l,applied_l,vanilla_fuelmass_kg,applied_fuelmass_kg,reason
+trailers\semitrailer_heavy_oiltank.xml,tank/service,5000,45000,5000,37800,cap: largest common fuel semitrailer ~45k L (geo 89.6k)
+trailers\semitrailer_oiltank.xml,tank/service,3700,38000,3700,31920,cap: typical fuel semitrailer 36-40k L (geo 60.8k)
+dlc_2_1\addons\cat_770g_tank.xml,tank/service,2000,30000,5600,25200,mining fuel truck on 770-class ~8000 gal
+dlc_19\addons\frame_addon_tank_long_derry_savior.xml,tank,2800,22300,7840,18732,geometry 26196 L x0.85
+dlc_5\addons\tatra_frame_addon_tank.xml,tank,2000,22200,5600,18648,geometry 26065 L x0.85
+dlc_3\addons\frame_addon_tank_long.xml,tank,2800,21700,7840,18228,geometry 25477 L x0.85
+trailers\trailer_oiltank.xml,tank,2000,19700,3700,16548,geometry 23166 L x0.85
+dlc_4\addons\frame_tank_zikz_605r.xml,tank,1800,15200,5040,12768,geometry 17882 L x0.85
+dlc_12_5\addons\azov_670963n_frame_addon_tank.xml,tank,2500,14700,7000,12348,geometry 17268 L x0.85
+dlc_17_5\addons\frame_addon_tank_mercedes_zetros_6x6.xml,tank,1800,13700,5040,11508,geometry 16070 L x0.85
+dlc_18_1\addons\frame_addon_tank_mercedes_3850.xml,tank,1800,13700,5040,11508,geometry 16070 L x0.85
+dlc_9\zikz_612h_mastodont_tuning\frame_addon_tank_zikz_612h_mastodon.xml,tank,1800,13700,12000,11508,geometry 16070 L x0.85
+addons\cat_745c_fuel_tank.xml,tank,1600,13700,4480,11508,geometry 16152 L x0.85
+addons\frame_addon_tank.xml,tank,1800,13700,5040,11508,geometry 16070 L x0.85
+dlc_2_1\addons\cat_770g_service.xml,tank/service,900,11400,2520,9576,mining service body ~3000 gal
+dlc_10\addons\frame_addon_maintainer_big_kenworth_963.xml,tank/service,2000,7600,5600,6384,big fuel/lube body ~2000 gal
+dlc_19\addons\frame_addon_maintainer_big_high.xml,tank/service,2000,7600,,,big fuel/lube body ~2000 gal
+addons\cat_745c_service.xml,tank/service,1100,7600,3080,6384,ADT fuel/lube service body ~2000 gal
+addons\frame_addon_maintainer_big.xml,tank/service,2000,7600,5600,6384,big fuel/lube body ~2000 gal
+dlc_6\addons\step_3364_crocodile_tank.xml,tank,900,4100,2520,3444,geometry 4774 L x0.85
+dlc_16_5\addons\frame_addon_maintainer_2.xml,tank/service,1400,3800,3920,3192,service body ~1000 gal
+dlc_17_5\addons\frame_addon_mantainer_mercedes_actros_6x6.xml,tank/service,1400,3800,3920,3192,service body ~1000 gal
+dlc_18_1\addons\frame_addon_mercedes_3850_service.xml,tank/service,1350,3800,3080,3192,service body ~1000 gal
+dlc_19\addons\frame_addon_maintainer_derry_savior.xml,tank/service,1400,3800,3920,3192,service body ~1000 gal
+addons\frame_addon_maintainer.xml,tank/service,1400,3800,3920,3192,service body ~1000 gal
+trailers\trailer_addon_maintainer.xml,tank/service,2000,3800,,,service trailer ~1000 gal
+dlc_19\addons\wortek_250t_addon_fuel_tank.xml,tank,1000,3200,2800,2688,geometry 3707 L x0.85
+dlc_17\addons\frame_addon_tank_small_02.xml,tank,900,2700,2520,2268,geometry 3233 L x0.85
+dlc_1_1\addons\frame_addon_tank_small.xml,tank,900,2700,2520,2268,geometry 3233 L x0.85
+dlc_4\addons\tatra_805_tank.xml,tank,900,2500,2520,2100,geometry 2937 L x0.85
+trailers\scout_trailer_oiltank.xml,tank,900,1800,900,1512,geometry 2147 L x0.85
+dlc_1_2\addons\frame_addon_tank_small_short.xml,tank,600,1700,1680,1428,geometry 2040 L x0.85
+dlc_3\trailers\trailer_generator.xml,keep,1500,1500,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15_5\addons\frame_addon_freightliner_fld120_kung.xml,keep,450,450,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16_5\addons\frame_addon_padera_std4_kung.xml,keep,400,400,1120,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_17_5\addons\frame_addon_heavy_repair_mercedes_zetros_6x6.xml,keep,400,400,1120,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_11\trailers\scout_trailer_heavy_repair.xml,keep,300,300,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16\addons\hib_billert_1980_frame_addon_kung.xml,keep,300,300,840,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16_5\addons\frame_addon_kung_avenhorn_a15.xml,keep,300,300,840,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_17\addons\frame_addon_voron_g5352_kung.xml,keep,300,300,840,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_19\addons\frame_addon_derry_savior_sideboard_2.xml,keep,300,300,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_17_5\mercedes_benz_actros_6x6_tuning\mercedes_benz_actros_6x6_roofrack_1.xml,keep,260,260,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_19\derry_savior_tuning\derry_savior_spareparts.xml,keep,260,260,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_11\addons\frame_addon_heavy_repair.xml,keep,250,250,700,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_11\addons\frame_addon_heavy_repair_mastadon.xml,keep,250,250,700,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15\sleiter_mfk816_tuning\sleiter_mfk816_roofrack.xml,keep,240,240,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15\trailers\semitrailer_flatbed_6.xml,keep,240,240,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_18_1\addons\frame_addon_mercedes_mamute_1519_kung.xml,keep,240,240,3120,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_1\addons\ford_f750_pickup_rooftrunk.xml,keep,240,240,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_2\chevy_apache_tuning\chevy_apache_trunk_2.xml,keep,240,240,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+khan_lo4f_tuning\khan_lo4f_trunk_stuff.xml,keep,240,240,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15\addons\mercer_k520_frame_addon_kung.xml,keep,220,220,616,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15_5\addons\frame_addon_freightliner_fld120_repairs.xml,keep,200,200,840,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_17\addons\frame_addon_heavy_repair_voron_g5352.xml,keep,200,200,560,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_18\hib_billert_m816_tuning\hib_billert_m816_roofrack_1.xml,keep,200,200,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_4\zikz_605r_tuning\zikz_605r_roofrack_1.xml,keep,200,200,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_7\azov_43_191_sprinter_tuning\azov_43_191_sprinter_supplies.xml,keep,200,200,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15_5\addons\western_star_6900xd_frame_addon_tow.xml,keep,180,180,504,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_18\trailers\semitrailer_gooseneck_3.xml,keep,180,180,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_8\addons\kirovets_k7m_kung.xml,keep,180,180,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_9\zikz_612h_mastodont_tuning\zikz_612h_mastodont_roofrack.xml,keep,180,180,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_10\kenworth_963_tuning\kenworth_963_roofrack_1.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_12\mtb_8106_tuning\mtb_8106_roofrack.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_13\plad_450_tuning\plad_450_roofrack_1.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_14\earthroamer_lti_tuning\earthroamer_lti_kung_consumables.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_14\earthroamer_sx_tuning\earthroamer_sx_kung_consumables.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16_5\avenhorn_a15_tuning\avenhorn_a15_bumper_1.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16_5\avenhorn_a15_tuning\avenhorn_a15_bumper_2.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_18_1\mercedes_3850_tuning\mercedes_3850_roofrack_1.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_18_1\mercedes_mamute_1519_tuning\mercedes_mamute_1519_spare_wheels.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_19\addons\wortek_250t_addon_kung.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_19\addons\wortek_250t_addon_sideboard_2.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_4\tatra_t813_tuning\tatra_t813_roofrack_1.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_5\tatra_force_t815_7_tuning\tatra_force_t815_7_roofrack.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_8\rezvani_hercules_6x6_tuning\rezvani_hercules_6x6_trunk_1.xml,keep,160,160,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_11\trailers\scout_trailer_light_repair.xml,keep,150,150,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_12\femm_37at_tuning\femm_37at_roofrack_01.xml,keep,140,140,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_17_5\mercedes_benz_zetros_6x6_tuning\mercedes_benz_zetros_6x6_roofrack_1.xml,keep,140,140,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_18\mercer_6x6r_230_tuning\mercer_6x6r_230_roofrack.xml,keep,140,140,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_19\derry_savior_tuning\derry_savior_roofrack.xml,keep,140,140,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_2_2\krs_58_bandit_tuning\krs_58_bandit_roofrack_1.xml,keep,140,140,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+international_scout_800_tuning\international_scout_800_roofrack_1.xml,keep,140,140,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+khan_lo4f_tuning\khan_lo4f_roofrack_1.xml,keep,140,140,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_11\addons\frame_addon_flatbed_kenworth_963_2.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_12_5\azov_670963n_tuning\azov_670963n_roofrack_1.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_13\aac_58dw_tuning\aac_58dw_roofrack.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15\trailers\semitrailer_flatbed_3.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16\hib_billert_1980_tuning\hib_billert_1980_roofrack_1.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16\sleiter_st833_chimera_tuning\sleiter_st833_chimera_roofrack_1.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16_5\padera_std4_tuning\padera_std4_roofrack_1.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_17\jangsu_rx600_tuning\jangsu_rx600_roofrack.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_1\addons\ford_f750_pickup.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_1\trailers\scout_trailer_radar.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_2\chevy_apache_tuning\chevy_apache_roofrack_1.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_8\western_star_nf1424_tuning\western_star_nf1424_roofrack.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_9\derry_special_15c177_tunning\derry_special_15c177_roofrack_01a.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_9\zikz_566a_tunning\zikz_566a_roofrack_01a.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+chevrolet_ck1500_tuning\chevrolet_ck1500_trunk_stuff_2.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+international_scout_800_tuning\international_scout_800_trunk_stuff.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+tuz_420_tatarin_tuning\tuz_420_tatarin_trunk_1.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+yar_87_tuning\yar_87_roofrack_1.xml,keep,120,120,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_11\burlak_6x6_tuning\burlak_6x6_tent.xml,keep,100,100,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_11\neo_falcon_2000_tuning\neo_falcon_2000_roofrack_1.xml,keep,100,100,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_14_2\mack_terra_pro_tuning\mack_terra_pro_roofrack_1.xml,keep,100,100,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_17\voron_g5352_tuning\voron_g5352_roofrack_1.xml,keep,100,100,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_1\ford_f750_tuning\ford_f750_rooftrunk_1.xml,keep,100,100,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_6\land_rover_defender_110_tuning\land_rover_defender_110_roofrack.xml,keep,100,100,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_6\land_rover_defender_90_tuning\land_rover_defender_90_roofrack.xml,keep,100,100,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_8\rezvani_hercules_6x6_tuning\rezvani_hercules_6x6_roofrack_1.xml,keep,100,100,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_10\kenworth_w990_tuning\kenworth_w990_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_10\mack_defense_m917_tuning\mack_defense_m917_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_11\burlak_6x6_tuning\burlak_6x6_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_13_5\rezvani_tank_tuning\rezvani_tank_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_14_1\kenworth_c500_tuning\kenworth_c500_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_14_1\kenworth_t880_tuning\kenworth_t880_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_14_2\mack_pinnacle_tuning\mack_pinnacle_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15_5\western_star_6900xd_tuning\western_star_6900xd_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16\plad_440_tuning\plad_440_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_18_1\mercedes_mamute_1519_tuning\mercedes_mamute_1519_protection_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_1\tuz_16_actaeon_tuning\tuz_16_actaeon_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_2\chevy_apache_tuning\chevy_apache_trunk_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_4\tatra_805_tuning\tatra_805_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_8\step_39331_pike_tuning\step_39331_pike_roofrack.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+chevrolet_ck1500_tuning\chevrolet_ck1500_rooftop_trunk.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+khan_39_marshall_tuning\khan_39_marshall_roofrack_1.xml,keep,80,80,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16\addons\sleiter_st833_chimera_frame_addon_flatbed_2.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_16\sleiter_st833_chimera_tuning\sleiter_st833_chimera_wheel_addon.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_2\tuz_108_warthog_tuning\tuz_108_warthog_trunk.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_4\khan_317_sentinel_tuning\khan_317_sentinel_roofrack.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_5\jeep_cj7_renegade_tuning\jeep_cj7_renegade_roofrack.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_6\addons\step_3364_crocodile_kung.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_6\step_3364_crocodile_tuning\step_3364_crocodile_roofrack.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_6\step_3364_crocodile_tuning\step_3364_crocodile_sideboard.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_7\gor_by4_tuning\gor_by4_roofrack.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_7\gor_by4_tuning\gor_by4_roofrack_2.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_8\rezvani_hercules_6x6_tuning\rezvani_hercules_6x6_roofrack_2.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_8\step_39331_pike_tuning\step_39331_pike_sideboard.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+addons\international_loadstar_1700_pickup.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+don_71_tuning\don_71_roofrack_1.xml,keep,60,60,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_9\zikz_612h_mastodont_tuning\zikz_612h_mastodont_electricbox.xml,keep,50,50,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15\addons\mercer_k520_frame_addon_sideboard.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_15\mercer_k520_tuning\mercer_k520_roofrack_1.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_18_1\mercedes_mamute_1519_tuning\mercedes_mamute_1519_mudguard_default.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_19\addons\wortek_250t_addon_sideboard_1.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_4\khan_317_sentinel_tuning\khan_317_sentinel_trunk.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_4\zikz_605r_tuning\zikz_605r_trunk_1.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_5\jeep_wrangler_tuning\jeep_wrangler_roofrack_1.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+chevrolet_ck1500_tuning\chevrolet_ck1500_rooftop_trunk_2.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+don_71_tuning\don_71_roofrack_2.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+hummer_h2_tuning\hummer_h2_roofrack.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+hummer_h2_tuning\hummer_h2_trunk.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+tuz_166_tuning\tuz_166_roofrack_1.xml,keep,40,40,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_1_1\ford_f750_tuning\ford_f750_trunk.xml,keep,20,20,,,"keep: jerrycans/stash (~20 L per can, already realistic)"
+dlc_14\addons\earthroamer_radar.xml,keep,0,0,,,"keep: jerrycans/stash (~20 L per can, already realistic)"

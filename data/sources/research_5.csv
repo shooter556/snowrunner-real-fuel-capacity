@@ -1,0 +1,27 @@
+truck,game_name,prototype,real_l_raw,final_l,confidence,source,note
+tatra_t813,Tatra Т813,Tatra 813 Kolos 8x8,260,260,medium,https://www.armedconflicts.com/-t13189,260 L per valka.cz and sale listing; Denik article cites 2x230 L
+zikz_605r,ZiKZ 605R,MAZ-537,840,840,high,https://en.wikipedia.org/wiki/MAZ-537,2x 420 L tanks
+cat_ct681,Caterpillar CT681,Caterpillar CT681,379,380,medium,https://www.constructionequipment.com/evaluations/field-test/article/10749564/caterpillar-ct681-designed-for-new-markets,100 US gal on tested dump unit; options vary
+international_hx_520,International HX 520,International HX520,568,570,low,https://www.internationaltrucks.com/trucks/hx-series/detailed-specs,150 US gal typical dealer spec; factory range 60-300 gal
+jeep_cj7_renegade,Jeep CJ7 Renegade,Jeep CJ-7 Renegade (1976-86),76,80,medium,https://jeep-cj.com/community/threads/gas-tank-capasity.23453,20 US gal optional tank; standard 15 gal (57 L)
+jeep_wrangler,Jeep Wrangler,Jeep Wrangler JL Rubicon 2-door,66,70,high,https://www.jeep.com/wrangler/faq.html,17.5 US gal (2-door); 4-door 21.5 gal = 81 L
+tatra_force_t815_7,Tatra FORCE T815-7,Tatra Force T815-7 6x6,320,320,medium,https://www.tatratrucks.com/underwood/download/files/tatra-t815-7m3r31-6x6-container-carrier_en.pdf,6x6 options 220/320/420 L
+tatra_phoenix,Tatra PHOENIX,Tatra Phoenix T158 6x6,340,340,high,https://www.tatratrucks.com/underwood/download/files/tatra-phoenix-t158-8p3n36-6x6-semitrailer-tractor.pdf,Wikipedia 345 L; options 220-545 L
+ank_mk38_ht,ANK MK38 CIVILIAN,AM General M939 5-ton 6x6,307,310,medium,https://trucks5ton.tpub.com/TM-9-2320-272-24-1/TM-9-2320-272-24-10034.htm,single tank 81 US gal; dual-tank option 139 gal (526 L)
+aramatsu_forester,Aramatsu Forester,John Deere 1210E forwarder,250,250,low,https://www.brokentractor.com/p/john-deere-1210e-forwarder-parts-specs/,66 US gal per parts site; successor 1210G is 167 L
+land_rover_defender_110,Land Rover Defender 110,Land Rover Defender 110 (classic),75,80,medium,https://www.aulro.com/afvb/archive/index.php/t-64054.html,Td5/Puma 110 75 L; earlier 110 79.5 L
+land_rover_defender_90,Land Rover Defender 90,Land Rover Defender 90 (classic),60,60,medium,https://www.landyzone.co.uk/land-rover/whats-the-fuel-tank-capacity.288097,Td5/Puma 90 60 L (55 usable)
+step_3364_crocodile,"Step 33-64 \""Crocodile\""",ZIL-164,150,150,medium,https://ru.wikipedia.org/wiki/ЗИЛ-164,ZIL-164A 150 L (infobox says 160 L)
+tayga_6455b,Tayga 6455B,KrAZ-255B,330,330,medium,https://ru.wikipedia.org/wiki/КрАЗ-255,2x 165 L; a 1988 handbook cites 2x150 L
+azov_43_191_sprinter,"Azov 43-191 \""Sprinter\""",KamAZ-4326 Dakar rally truck,1000,1000,medium,https://www.motorsport.com/dakar/news/kamaz-reveals-new-cab-truck-to-conquer-the-rally-dakar-2017-743073/743073/,race tank ~1000 L; production KamAZ-4326 350 L
+gor_by4,Gor BY-4,ZAZ-965 Zaporozhets,30,30,medium,https://ru.wikipedia.org/wiki/ЗАЗ-965,30 L
+western_star_57x,Western Star 57X,Western Star 57X,757,760,medium,https://www.truckinginfo.com/news/western-star-57x-a-new-star-is-born,2x 100 US gal; factory 60-150 gal per side
+kirovets_k700,Kirovets K-700,Kirovets K-700,450,450,medium,https://tractordata.com/farm-tractors/008/5/2/8521-kirovets-k-700.html,original K-700; later K-700A 2x320 L
+kirovets_k7m,Kirovets K-7М,Kirovets K-7M,800,800,high,https://kirovets-ptz.com/upload/iblock/546/n32m3biftnzx8lzlqgncuy6h9mmfouhm/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%20%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%9A7%D0%9C.pdf,800 L per PTZ factory doc; some dealers list up to 1162 L
+rezvani_hercules_6x6,Rezvani Hercules 6x6,Rezvani Hercules 6x6 (Jeep Gladiator based),83,80,low,https://moparinsiders.com/meet-the-jeep-gladiator-based-2021-rezvani-hercules-6x6,assumes stock Jeep Gladiator 22 US gal tank; Rezvani publishes none
+step_39331_pike,"Step 39331 \""Pike\""",ZIL-133G1,250,250,medium,https://ru.wikipedia.org/wiki/ЗИЛ-133,2x 125 L (ZIL-133G1/G2); diesel 133GYa 170 L
+western_star_nf1424,Western Star 47X NF 1424,Western Star 47X boom/crane truck,379,380,low,https://www.westernstartrucks.com/trucks/47x-specs,assumes single 100 US gal tank; options 60-150 gal per side
+western_star_nf1430,Western Star 47X NF 1430,Western Star 47X boom/crane truck,379,380,low,https://www.westernstartrucks.com/trucks/47x-specs,assumes single 100 US gal tank; options 60-150 gal per side
+derry_special_15c177,Derry Special 15C-177,Oshkosh M1120A4 HEMTT LHS,587,590,medium,https://oshkoshdefense.com/wp-content/uploads/2018/12/HEMTTA4_Resupply_10.11.pdf,155 US gal (HEMTT A4 family)
+zikz_566a,ZiKZ 566A,MAZ-502,225,230,estimate,https://ru.wikipedia.org/wiki/МАЗ-502,estimate: no MAZ-502 figure found; based on MAZ-200 chassis tank (225 L)
+zikz_612h_mastodont,ZiKZ 612H,MAZ-7310,700,700,medium,https://ru.wikipedia.org/wiki/МАЗ-7310,2x 260 L + 180 L
