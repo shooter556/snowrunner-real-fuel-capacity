@@ -1,0 +1,128 @@
+file	fuel_capacity_l	fuel_mass_kg
+[media]\_dlc\DLC_trial_6\classes\trucks\gmc_8000.xml	285->470	
+[media]\_dlc\dlc_10\classes\trucks\addons\frame_addon_maintainer_big_kenworth_963.xml	2000->7600	5600->6384
+[media]\_dlc\dlc_10\classes\trucks\kenworth_963.xml	510->760	
+[media]\_dlc\dlc_10\classes\trucks\kenworth_w990.xml	380->830	
+[media]\_dlc\dlc_10\classes\trucks\mack_defense_m917.xml	350->380	
+[media]\_dlc\dlc_11\classes\trucks\burlak_6x6.xml	280->720	
+[media]\_dlc\dlc_12\classes\trucks\femm_37at.xml	340->700	
+[media]\_dlc\dlc_12\classes\trucks\mtb_8106.xml	80->90	
+[media]\_dlc\dlc_12_5\classes\trucks\addons\azov_670963n_frame_addon_tank.xml	2500->14700	7000->12348
+[media]\_dlc\dlc_12_5\classes\trucks\azov_670963n.xml	350->700	
+[media]\_dlc\dlc_13\classes\trucks\plad_450.xml	300->400	
+[media]\_dlc\dlc_14\classes\trucks\ankatra_1160.xml	180->300	
+[media]\_dlc\dlc_14\classes\trucks\earthroamer_lti.xml	260->360	
+[media]\_dlc\dlc_14\classes\trucks\earthroamer_sx.xml	280->380	
+[media]\_dlc\dlc_14\classes\trucks\futom_7290ra.xml	400->1000	
+[media]\_dlc\dlc_14_1\classes\trucks\kenworth_c500.xml	375->1700	
+[media]\_dlc\dlc_14_1\classes\trucks\kenworth_t880.xml	350->1340	
+[media]\_dlc\dlc_14_2\classes\trucks\mack_pinnacle.xml	350->760	
+[media]\_dlc\dlc_14_2\classes\trucks\mack_terra_pro.xml	280->300	
+[media]\_dlc\dlc_15\classes\trucks\mercer_k520.xml	240->380	
+[media]\_dlc\dlc_15\classes\trucks\sleiter_mfk816.xml	380->800	
+[media]\_dlc\dlc_15_5\classes\trucks\freightliner_fld120.xml	310->1140	
+[media]\_dlc\dlc_15_5\classes\trucks\western_star_6900xd.xml	320->1140	
+[media]\_dlc\dlc_16\classes\trucks\hib_billert_1980.xml	180->300	
+[media]\_dlc\dlc_16\classes\trucks\plad_440.xml	240->300	
+[media]\_dlc\dlc_16\classes\trucks\sleiter_st833_chimera.xml	360->500	
+[media]\_dlc\dlc_16_5\classes\trucks\addons\frame_addon_maintainer_2.xml	1400->3800	3920->3192
+[media]\_dlc\dlc_16_5\classes\trucks\avenhorn_a15.xml	400->720	
+[media]\_dlc\dlc_16_5\classes\trucks\padera_std4.xml	250->570	
+[media]\_dlc\dlc_17\classes\trucks\addons\frame_addon_tank_small_02.xml	900->2700	2520->2268
+[media]\_dlc\dlc_17\classes\trucks\jangsu_rx600.xml	160->250	
+[media]\_dlc\dlc_17_5\classes\trucks\addons\frame_addon_mantainer_mercedes_actros_6x6.xml	1400->3800	3920->3192
+[media]\_dlc\dlc_17_5\classes\trucks\addons\frame_addon_tank_mercedes_zetros_6x6.xml	1800->13700	5040->11508
+[media]\_dlc\dlc_17_5\classes\trucks\mercedes_benz_actros_6x6.xml	180->900	
+[media]\_dlc\dlc_17_5\classes\trucks\mercedes_benz_zetros_6x6.xml	360->1000	
+[media]\_dlc\dlc_18\classes\trucks\hib_billert_m816.xml	280->760	
+[media]\_dlc\dlc_18_1\classes\trucks\addons\frame_addon_mercedes_3850_service.xml	1350->3800	3080->3192
+[media]\_dlc\dlc_18_1\classes\trucks\addons\frame_addon_tank_mercedes_3850.xml	1800->13700	5040->11508
+[media]\_dlc\dlc_18_1\classes\trucks\mercedes_3850.xml	380->600	
+[media]\_dlc\dlc_19\classes\trucks\addons\frame_addon_maintainer_big_high.xml	2000->7600	
+[media]\_dlc\dlc_19\classes\trucks\addons\frame_addon_maintainer_derry_savior.xml	1400->3800	3920->3192
+[media]\_dlc\dlc_19\classes\trucks\addons\frame_addon_tank_long_derry_savior.xml	2800->22300	7840->18732
+[media]\_dlc\dlc_19\classes\trucks\addons\wortek_250t_addon_fuel_tank.xml	1000->3200	2800->2688
+[media]\_dlc\dlc_19\classes\trucks\derry_savior.xml	280->590	
+[media]\_dlc\dlc_1_1\classes\trucks\addons\frame_addon_tank_small.xml	900->2700	2520->2268
+[media]\_dlc\dlc_1_1\classes\trucks\ford_f750.xml	140->190	
+[media]\_dlc\dlc_1_1\classes\trucks\tuz_16_actaeon.xml	110->210	
+[media]\_dlc\dlc_1_2\classes\trucks\addons\frame_addon_tank_small_short.xml	600->1700	1680->1428
+[media]\_dlc\dlc_1_2\classes\trucks\tuz_108_warthog.xml	200->210	
+[media]\_dlc\dlc_2_1\classes\trucks\addons\cat_770g_service.xml	900->11400	2520->9576
+[media]\_dlc\dlc_2_1\classes\trucks\addons\cat_770g_tank.xml	2000->30000	5600->25200
+[media]\_dlc\dlc_2_1\classes\trucks\cat_770g.xml	530->800	
+[media]\_dlc\dlc_2_1\classes\trucks\cat_th357.xml	110->150	
+[media]\_dlc\dlc_2_1\classes\trucks\western_star_49x.xml	290->1140	
+[media]\_dlc\dlc_2_2\classes\trucks\krs_58_bandit.xml	150->210	
+[media]\_dlc\dlc_3\classes\trucks\addons\frame_addon_tank_long.xml	2800->21700	7840->18228
+[media]\_dlc\dlc_3\classes\trucks\boar_45318.xml	300->1040	
+[media]\_dlc\dlc_3\classes\trucks\pacific_p512.xml	300->760	
+[media]\_dlc\dlc_3\classes\trucks\paystar_5600ts.xml	280->450	
+[media]\_dlc\dlc_4\classes\trucks\addons\frame_tank_zikz_605r.xml	1800->15200	5040->12768
+[media]\_dlc\dlc_4\classes\trucks\addons\tatra_805_tank.xml	900->2500	2520->2100
+[media]\_dlc\dlc_4\classes\trucks\tatra_t813.xml	380->460	
+[media]\_dlc\dlc_4\classes\trucks\zikz_605r.xml	380->840	
+[media]\_dlc\dlc_4_1\classes\trucks\cat_ct681.xml	260->380	
+[media]\_dlc\dlc_4_1\classes\trucks\international_hx_520.xml	280->1140	
+[media]\_dlc\dlc_5\classes\trucks\addons\tatra_frame_addon_tank.xml	2000->22200	5600->18648
+[media]\_dlc\dlc_5\classes\trucks\jeep_cj7_renegade.xml	75->80	
+[media]\_dlc\dlc_5\classes\trucks\tatra_force_t815_7.xml	380->420	
+[media]\_dlc\dlc_5\classes\trucks\tatra_phoenix.xml	345->550	
+[media]\_dlc\dlc_6\classes\trucks\addons\step_3364_crocodile_tank.xml	900->4100	2520->3444
+[media]\_dlc\dlc_6\classes\trucks\ank_mk38_ht.xml	200->530	
+[media]\_dlc\dlc_6\classes\trucks\step_3364_crocodile.xml	150->160	
+[media]\_dlc\dlc_7\classes\trucks\azov_43_191_sprinter.xml	350->1000	
+[media]\_dlc\dlc_7\classes\trucks\western_star_57x.xml	290->1140	
+[media]\_dlc\dlc_8\classes\trucks\kirovets_k700.xml	340->640	
+[media]\_dlc\dlc_8\classes\trucks\kirovets_k7m.xml	340->1160	
+[media]\_dlc\dlc_8\classes\trucks\western_star_nf1424.xml	290->1140	
+[media]\_dlc\dlc_8\classes\trucks\western_star_nf1430.xml	290->1140	
+[media]\_dlc\dlc_9\classes\trucks\derry_special_15c177.xml	380->590	
+[media]\_dlc\dlc_9\classes\trucks\zikz_566a.xml	150->230	
+[media]\_dlc\dlc_9\classes\trucks\zikz_612h_mastodont.xml	500->700	
+[media]\_dlc\dlc_9\classes\trucks\zikz_612h_mastodont_tuning\frame_addon_tank_zikz_612h_mastodon.xml	1800->13700	12000->11508
+[media]\classes\trucks\addons\cat_745c_fuel_tank.xml	1600->13700	4480->11508
+[media]\classes\trucks\addons\cat_745c_service.xml	1100->7600	3080->6384
+[media]\classes\trucks\addons\frame_addon_maintainer.xml	1400->3800	3920->3192
+[media]\classes\trucks\addons\frame_addon_maintainer_big.xml	2000->7600	5600->6384
+[media]\classes\trucks\addons\frame_addon_tank.xml	1800->13700	5040->11508
+[media]\classes\trucks\ank_mk38.xml	200->530	
+[media]\classes\trucks\azov_4220_antarctic.xml	340->500	
+[media]\classes\trucks\azov_5319.xml	200->500	
+[media]\classes\trucks\azov_64131.xml	350->500	
+[media]\classes\trucks\azov_73210.xml	350->500	
+[media]\classes\trucks\cat_745c.xml	340->550	
+[media]\classes\trucks\cat_ct680.xml	280->450	
+[media]\classes\trucks\chevrolet_ck1500.xml	80->130	
+[media]\classes\trucks\dan_96320.xml	350->800	
+[media]\classes\trucks\derry_longhorn_3194.xml	370->760	
+[media]\classes\trucks\derry_longhorn_4520.xml	400->950	
+[media]\classes\trucks\ford_clt9000.xml	280->1140	
+[media]\classes\trucks\freightliner_m916a1.xml	200->380	
+[media]\classes\trucks\gmc_9500.xml	240->760	
+[media]\classes\trucks\hummer_h2.xml	80->120	
+[media]\classes\trucks\international_fleetstar_f2070a.xml	240->380	
+[media]\classes\trucks\international_loadstar_1700.xml	130->190	
+[media]\classes\trucks\international_paystar_5070.xml	240->380	
+[media]\classes\trucks\international_scout_800.xml	72->90	
+[media]\classes\trucks\international_transtar_4070a.xml	265->1140	
+[media]\classes\trucks\khan_39_marshall.xml	70->80	
+[media]\classes\trucks\kolob_74760.xml	380->1550	
+[media]\classes\trucks\kolob_74941.xml	340->1210	
+[media]\classes\trucks\navistar_5000mv.xml	340->760	
+[media]\classes\trucks\pacific_p12w.xml	350->760	
+[media]\classes\trucks\pacific_p16.xml	300->760	
+[media]\classes\trucks\royal_bm17.xml	280->750	
+[media]\classes\trucks\step_310e.xml	220->340	
+[media]\classes\trucks\tayga_6436.xml	330->500	
+[media]\classes\trucks\trailers\scout_trailer_oiltank.xml	900->1800	900->1512
+[media]\classes\trucks\trailers\semitrailer_heavy_oiltank.xml	5000->45000	5000->37800
+[media]\classes\trucks\trailers\semitrailer_oiltank.xml	3700->38000	3700->31920
+[media]\classes\trucks\trailers\trailer_addon_maintainer.xml	2000->3800	
+[media]\classes\trucks\trailers\trailer_oiltank.xml	2000->19700	3700->16548
+[media]\classes\trucks\tuz_166.xml	60->80	
+[media]\classes\trucks\voron_ae4380.xml	250->360	
+[media]\classes\trucks\voron_grad.xml	330->510	
+[media]\classes\trucks\ws_4964_white.xml	300->1080	
+[media]\classes\trucks\ws_6900xd_twin.xml	360->1140	
+[media]\classes\trucks\zikz_5368.xml	190->200	
