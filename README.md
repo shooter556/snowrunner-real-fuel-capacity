@@ -15,10 +15,11 @@
 
 ### 改了什么
 
-- **车辆油箱**：120 辆车中 95 辆增大，25 辆保持原值。
+- **车辆油箱**：120 辆车中 84 辆增大，36 辆保持原值。
   - 取真实原型车的**最大配置**（含副油箱）。
   - 真实值小于或等于原版的，保持原版不变（不缩小油箱）。
-  - 查不到资料或原型是虚构品牌的，按同级别真实车辆估算。每辆车的原型、来源和可信度见 [`data/trucks.csv`](data/trucks.csv)。
+  - 完全没有真实原型的虚构车辆，保持原版不变。
+  - 有原型但查不到油箱资料、或原型无法确认的，按同级别真实车辆估算。每辆车的原型、来源和可信度见 [`data/trucks.csv`](data/trucks.csv)。
 - **油罐配件 / 油罐拖车**：32 项增大，满载重量按柴油真实密度 0.84 kg/L 重算。
   - 油罐类：按游戏模型里油罐液体形状体积 ×0.85 计算。
   - 油罐半挂车：几何体积过大，封顶为真实常见尺寸（普通 38,000 L，重型 45,000 L）。
@@ -83,10 +84,11 @@ Changes the fuel capacity of every SnowRunner truck, plus jerrycan addons, fuel/
 
 ### What changes
 
-- **Truck fuel tanks**: 95 of 120 trucks get bigger tanks; 25 keep the vanilla value.
+- **Truck fuel tanks**: 84 of 120 trucks get bigger tanks; 36 keep the vanilla value.
   - Uses the real prototype's **largest factory configuration** (auxiliary tanks included).
   - If the real value is lower than or equal to vanilla, vanilla is kept (no tank gets smaller).
-  - Where no data exists or the prototype is fictional, the value is estimated from comparable real trucks. Prototype, source and confidence for every truck are in [`data/trucks.csv`](data/trucks.csv).
+  - Fictional trucks with no real prototype keep the vanilla value.
+  - Where the prototype is known but has no published tank size, or cannot be confirmed, the value is estimated from comparable real trucks. Prototype, source and confidence for every truck are in [`data/trucks.csv`](data/trucks.csv).
 - **Fuel tank addons / tanker trailers**: 32 items get bigger, and their full-load mass is recalculated with real diesel density (0.84 kg/L).
   - Tank bodies: 0.85 × the volume of the fluid shape defined in the game model.
   - Fuel semitrailers: the geometry is oversized, so they are capped at common real sizes (38,000 L standard, 45,000 L heavy).

@@ -6,11 +6,8 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\dlc_10\classes\trucks\mack_defense_m917.xml	350->380	
 [media]\_dlc\dlc_11\classes\trucks\burlak_6x6.xml	280->720	
 [media]\_dlc\dlc_12\classes\trucks\femm_37at.xml	340->700	
-[media]\_dlc\dlc_12\classes\trucks\mtb_8106.xml	80->90	
 [media]\_dlc\dlc_12_5\classes\trucks\addons\azov_670963n_frame_addon_tank.xml	2500->14700	7000->12348
 [media]\_dlc\dlc_12_5\classes\trucks\azov_670963n.xml	350->700	
-[media]\_dlc\dlc_13\classes\trucks\plad_450.xml	300->400	
-[media]\_dlc\dlc_14\classes\trucks\ankatra_1160.xml	180->300	
 [media]\_dlc\dlc_14\classes\trucks\earthroamer_lti.xml	260->360	
 [media]\_dlc\dlc_14\classes\trucks\earthroamer_sx.xml	280->380	
 [media]\_dlc\dlc_14\classes\trucks\futom_7290ra.xml	400->1000	
@@ -18,23 +15,15 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\dlc_14_1\classes\trucks\kenworth_t880.xml	350->1340	
 [media]\_dlc\dlc_14_2\classes\trucks\mack_pinnacle.xml	350->760	
 [media]\_dlc\dlc_14_2\classes\trucks\mack_terra_pro.xml	280->300	
-[media]\_dlc\dlc_15\classes\trucks\mercer_k520.xml	240->380	
-[media]\_dlc\dlc_15\classes\trucks\sleiter_mfk816.xml	380->800	
 [media]\_dlc\dlc_15_5\classes\trucks\freightliner_fld120.xml	310->1140	
 [media]\_dlc\dlc_15_5\classes\trucks\western_star_6900xd.xml	320->1140	
-[media]\_dlc\dlc_16\classes\trucks\hib_billert_1980.xml	180->300	
-[media]\_dlc\dlc_16\classes\trucks\plad_440.xml	240->300	
-[media]\_dlc\dlc_16\classes\trucks\sleiter_st833_chimera.xml	360->500	
 [media]\_dlc\dlc_16_5\classes\trucks\addons\frame_addon_maintainer_2.xml	1400->3800	3920->3192
 [media]\_dlc\dlc_16_5\classes\trucks\avenhorn_a15.xml	400->720	
-[media]\_dlc\dlc_16_5\classes\trucks\padera_std4.xml	250->570	
 [media]\_dlc\dlc_17\classes\trucks\addons\frame_addon_tank_small_02.xml	900->2700	2520->2268
-[media]\_dlc\dlc_17\classes\trucks\jangsu_rx600.xml	160->250	
 [media]\_dlc\dlc_17_5\classes\trucks\addons\frame_addon_mantainer_mercedes_actros_6x6.xml	1400->3800	3920->3192
 [media]\_dlc\dlc_17_5\classes\trucks\addons\frame_addon_tank_mercedes_zetros_6x6.xml	1800->13700	5040->11508
 [media]\_dlc\dlc_17_5\classes\trucks\mercedes_benz_actros_6x6.xml	180->900	
 [media]\_dlc\dlc_17_5\classes\trucks\mercedes_benz_zetros_6x6.xml	360->1000	
-[media]\_dlc\dlc_18\classes\trucks\hib_billert_m816.xml	280->760	
 [media]\_dlc\dlc_18_1\classes\trucks\addons\frame_addon_mercedes_3850_service.xml	1350->3800	3080->3192
 [media]\_dlc\dlc_18_1\classes\trucks\addons\frame_addon_tank_mercedes_3850.xml	1800->13700	5040->11508
 [media]\_dlc\dlc_18_1\classes\trucks\mercedes_3850.xml	380->600	
