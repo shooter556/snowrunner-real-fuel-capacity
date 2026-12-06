@@ -1,7 +1,7 @@
 file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\DLC_trial_6\classes\trucks\gmc_8000.xml	285->470	
 [media]\_dlc\dlc_10\classes\trucks\addons\frame_addon_maintainer_big_kenworth_963.xml	2000->7600	5600->6384
-[media]\_dlc\dlc_10\classes\trucks\kenworth_963.xml	510->760	
+[media]\_dlc\dlc_10\classes\trucks\kenworth_963.xml	510->2080	
 [media]\_dlc\dlc_10\classes\trucks\kenworth_w990.xml	380->830	
 [media]\_dlc\dlc_10\classes\trucks\mack_defense_m917.xml	350->380	
 [media]\_dlc\dlc_11\classes\trucks\burlak_6x6.xml	280->720	
