@@ -48,6 +48,13 @@ python3 tools/install.py -p "<游戏目录>/preload/paks/client/initial.pak" -n
 python3 tools/install.py -p "<游戏目录>/preload/paks/client/initial.pak" -r
 ```
 
+### 从旧版本升级
+
+新版本可能把某些车改回原版值（例如虚构车辆），对应的文件会从 `mod/` 中删除。直接覆盖安装不会还原这些文件，所以升级时要先还原原版 `initial.pak`，再重新安装：
+
+- 手动：用备份替换 `initial.pak`，再按上面的步骤重新拖入 `[media]`。
+- 脚本：先 `python3 tools/install.py -p "<...>/initial.pak" -u -r` 还原，再 `python3 tools/install.py -p "<...>/initial.pak" -r` 安装。
+
 ### 卸载
 
 - 手动：删除 `initial.pak`，把备份改名回 `initial.pak`。
@@ -116,6 +123,13 @@ python3 tools/build.py -p "<game dir>/preload/paks/client/initial.pak"
 python3 tools/install.py -p "<game dir>/preload/paks/client/initial.pak" -n
 python3 tools/install.py -p "<game dir>/preload/paks/client/initial.pak" -r
 ```
+
+### Upgrading from an older version
+
+A new version may return some trucks to vanilla (e.g. fictional trucks), and their files are then removed from `mod/`. Installing over the old version does not undo those files, so restore the vanilla `initial.pak` first and then install again:
+
+- Manual: replace `initial.pak` with your backup, then drag in `[media]` again as above.
+- Scripts: `python3 tools/install.py -p "<...>/initial.pak" -u -r` to restore, then `python3 tools/install.py -p "<...>/initial.pak" -r` to install.
 
 ### Uninstall
 
