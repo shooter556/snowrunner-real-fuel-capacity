@@ -30,7 +30,7 @@
 		EngineIconScale="1.6"
 		EngineStartDelay="0.8"
 		ExhaustStartTime="0.9"
-		FuelCapacity="760"
+		FuelCapacity="1140"
 		Responsiveness="0.15"
 		SteerSpeed="0.02"
 		TruckImage="pacificP1mchr"
