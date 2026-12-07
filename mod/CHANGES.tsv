@@ -15,7 +15,7 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\dlc_14_1\classes\trucks\kenworth_t880.xml	350->1340	
 [media]\_dlc\dlc_14_2\classes\trucks\mack_pinnacle.xml	350->760	
 [media]\_dlc\dlc_14_2\classes\trucks\mack_terra_pro.xml	280->300	
-[media]\_dlc\dlc_15_5\classes\trucks\freightliner_fld120.xml	310->1140	
+[media]\_dlc\dlc_15_5\classes\trucks\freightliner_fld120.xml	310->760	
 [media]\_dlc\dlc_15_5\classes\trucks\western_star_6900xd.xml	320->1140	
 [media]\_dlc\dlc_16_5\classes\trucks\addons\frame_addon_maintainer_2.xml	1400->3800	3920->3192
 [media]\_dlc\dlc_16_5\classes\trucks\avenhorn_a15.xml	400->720	

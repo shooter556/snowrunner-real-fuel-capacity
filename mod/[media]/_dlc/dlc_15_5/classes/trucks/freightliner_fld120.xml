@@ -78,7 +78,7 @@
 		EngineMarkerOffset="(0; 0; 0)"
 		EngineStartDelay="0.8"
 		ExhaustStartTime="0.9"
-		FuelCapacity="1140"
+		FuelCapacity="760"
 		FueltankMarkerOffset="(0; 0; 0)"
 		GearboxMarkerOffset="(0; 0; 0)"
 		Responsiveness="0.4"
