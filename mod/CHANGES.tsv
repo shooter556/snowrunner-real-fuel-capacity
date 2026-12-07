@@ -45,7 +45,7 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\dlc_2_2\classes\trucks\krs_58_bandit.xml	150->210	
 [media]\_dlc\dlc_3\classes\trucks\addons\frame_addon_tank_long.xml	2800->21700	7840->18228
 [media]\_dlc\dlc_3\classes\trucks\boar_45318.xml	300->1040	
-[media]\_dlc\dlc_3\classes\trucks\paystar_5600ts.xml	280->450	
+[media]\_dlc\dlc_3\classes\trucks\paystar_5600ts.xml	280->910	
 [media]\_dlc\dlc_4\classes\trucks\addons\frame_tank_zikz_605r.xml	1800->15200	5040->12768
 [media]\_dlc\dlc_4\classes\trucks\addons\tatra_805_tank.xml	900->2500	2520->2100
 [media]\_dlc\dlc_4\classes\trucks\tatra_t813.xml	380->460	
