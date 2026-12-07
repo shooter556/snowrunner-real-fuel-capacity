@@ -22,7 +22,7 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\dlc_17\classes\trucks\addons\frame_addon_tank_small_02.xml	900->2700	2520->2268
 [media]\_dlc\dlc_17_5\classes\trucks\addons\frame_addon_mantainer_mercedes_actros_6x6.xml	1400->3800	3920->3192
 [media]\_dlc\dlc_17_5\classes\trucks\addons\frame_addon_tank_mercedes_zetros_6x6.xml	1800->13700	5040->11508
-[media]\_dlc\dlc_17_5\classes\trucks\mercedes_benz_actros_6x6.xml	180->900	
+[media]\_dlc\dlc_17_5\classes\trucks\mercedes_benz_actros_6x6.xml	180->630	
 [media]\_dlc\dlc_17_5\classes\trucks\mercedes_benz_zetros_6x6.xml	360->1000	
 [media]\_dlc\dlc_18_1\classes\trucks\addons\frame_addon_mercedes_3850_service.xml	1350->3800	3080->3192
 [media]\_dlc\dlc_18_1\classes\trucks\addons\frame_addon_tank_mercedes_3850.xml	1800->13700	5040->11508

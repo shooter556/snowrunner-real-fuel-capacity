@@ -67,7 +67,7 @@
 		EngineMarkerOffset="(0; 0; 0)"
 		EngineStartDelay="0.7"
 		ExhaustStartTime="0.6"
-		FuelCapacity="900"
+		FuelCapacity="630"
 		Responsiveness="0.32"
 		SteerSpeed="0.026"
 		TruckImage="mercedesBenzActrosmchr"
