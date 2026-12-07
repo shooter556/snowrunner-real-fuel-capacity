@@ -96,7 +96,7 @@ tatra_805,Tatra 805,dlc_4,Tatra 805,190,100,190,medium,https://cs.wikipedia.org/
 tatra_t813,Tatra Т813,dlc_4,Tatra 813 Kolos 8x8,380,460,460,medium,https://www.armedconflicts.com/-t13189,260 L per valka.cz and sale listing; Denik article cites 2x230 L | top spec: 2x230 L
 zikz_605r,ZiKZ 605R,dlc_4,MAZ-537,380,840,840,high,https://en.wikipedia.org/wiki/MAZ-537,2x 420 L tanks
 cat_ct681,Caterpillar CT681,dlc_4_1,Caterpillar CT681,260,380,380,medium,https://www.constructionequipment.com/evaluations/field-test/article/10749564/caterpillar-ct681-designed-for-new-markets,100 US gal on tested dump unit; options vary
-international_hx_520,International HX 520,dlc_4_1,International HX520,280,1140,1140,low,https://www.internationaltrucks.com/trucks/hx-series/detailed-specs,150 US gal typical dealer spec; factory range 60-300 gal | top spec: 300 gal max
+international_hx_520,International HX 520,dlc_4_1,International HX520,280,1140,1140,medium,https://www.internationaltrucks.com/trucks/hx-series/detailed-specs ; HX520 spec sheet PM_INT_HX520Specs (2024-09-23),"Spec sheet: fuel tanks 60-300 gal, single or dual; 300 gal taken as total (1140 L)"
 jeep_cj7_renegade,Jeep CJ7 Renegade,dlc_5,Jeep CJ-7 Renegade (1976-86),75,80,80,medium,https://jeep-cj.com/community/threads/gas-tank-capasity.23453,20 US gal optional tank; standard 15 gal (57 L)
 jeep_wrangler,Jeep Wrangler,dlc_5,Jeep Wrangler JL Rubicon 2-door,80,70,80,high,https://www.jeep.com/wrangler/faq.html,17.5 US gal (2-door); 4-door 21.5 gal = 81 L
 tatra_force_t815_7,Tatra FORCE T815-7,dlc_5,Tatra Force T815-7 6x6,380,420,420,medium,https://www.tatratrucks.com/underwood/download/files/tatra-t815-7m3r31-6x6-container-carrier_en.pdf,6x6 options 220/320/420 L | top spec: 420 L option
