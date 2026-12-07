@@ -33,7 +33,7 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\dlc_19\classes\trucks\addons\wortek_250t_addon_fuel_tank.xml	1000->3200	2800->2688
 [media]\_dlc\dlc_19\classes\trucks\derry_savior.xml	280->590	
 [media]\_dlc\dlc_1_1\classes\trucks\addons\frame_addon_tank_small.xml	900->2700	2520->2268
-[media]\_dlc\dlc_1_1\classes\trucks\ford_f750.xml	140->190	
+[media]\_dlc\dlc_1_1\classes\trucks\ford_f750.xml	140->490	
 [media]\_dlc\dlc_1_1\classes\trucks\tuz_16_actaeon.xml	110->210	
 [media]\_dlc\dlc_1_2\classes\trucks\addons\frame_addon_tank_small_short.xml	600->1700	1680->1428
 [media]\_dlc\dlc_1_2\classes\trucks\tuz_108_warthog.xml	200->210	
