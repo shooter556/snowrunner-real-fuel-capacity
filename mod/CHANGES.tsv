@@ -41,7 +41,7 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\dlc_2_1\classes\trucks\addons\cat_770g_tank.xml	2000->30000	5600->25200
 [media]\_dlc\dlc_2_1\classes\trucks\cat_770g.xml	530->800	
 [media]\_dlc\dlc_2_1\classes\trucks\cat_th357.xml	110->150	
-[media]\_dlc\dlc_2_1\classes\trucks\western_star_49x.xml	290->1140	
+[media]\_dlc\dlc_2_1\classes\trucks\western_star_49x.xml	290->1550	
 [media]\_dlc\dlc_2_2\classes\trucks\krs_58_bandit.xml	150->210	
 [media]\_dlc\dlc_3\classes\trucks\addons\frame_addon_tank_long.xml	2800->21700	7840->18228
 [media]\_dlc\dlc_3\classes\trucks\boar_45318.xml	300->1040	
@@ -63,8 +63,8 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\dlc_7\classes\trucks\western_star_57x.xml	290->1140	
 [media]\_dlc\dlc_8\classes\trucks\kirovets_k700.xml	340->640	
 [media]\_dlc\dlc_8\classes\trucks\kirovets_k7m.xml	340->1160	
-[media]\_dlc\dlc_8\classes\trucks\western_star_nf1424.xml	290->1140	
-[media]\_dlc\dlc_8\classes\trucks\western_star_nf1430.xml	290->1140	
+[media]\_dlc\dlc_8\classes\trucks\western_star_nf1424.xml	290->1550	
+[media]\_dlc\dlc_8\classes\trucks\western_star_nf1430.xml	290->1550	
 [media]\_dlc\dlc_9\classes\trucks\derry_special_15c177.xml	380->590	
 [media]\_dlc\dlc_9\classes\trucks\zikz_566a.xml	150->230	
 [media]\_dlc\dlc_9\classes\trucks\zikz_612h_mastodont.xml	500->700	
