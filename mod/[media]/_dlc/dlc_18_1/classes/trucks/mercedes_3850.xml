@@ -38,7 +38,7 @@
 		EngineIconScale="1.0"
 		EngineStartDelay="3.2"
 		ExhaustStartTime="2.8"
-		FuelCapacity="600"
+		FuelCapacity="1500"
 		Responsiveness="0.18"
 		SteerSpeed="0.022"
 		TruckImage="mercedesBenz3850mchr"

@@ -26,7 +26,7 @@ file	fuel_capacity_l	fuel_mass_kg
 [media]\_dlc\dlc_17_5\classes\trucks\mercedes_benz_zetros_6x6.xml	360->1000	
 [media]\_dlc\dlc_18_1\classes\trucks\addons\frame_addon_mercedes_3850_service.xml	1350->3800	3080->3192
 [media]\_dlc\dlc_18_1\classes\trucks\addons\frame_addon_tank_mercedes_3850.xml	1800->13700	5040->11508
-[media]\_dlc\dlc_18_1\classes\trucks\mercedes_3850.xml	380->600	
+[media]\_dlc\dlc_18_1\classes\trucks\mercedes_3850.xml	380->1500	
 [media]\_dlc\dlc_19\classes\trucks\addons\frame_addon_maintainer_big_high.xml	2000->7600	
 [media]\_dlc\dlc_19\classes\trucks\addons\frame_addon_maintainer_derry_savior.xml	1400->3800	3920->3192
 [media]\_dlc\dlc_19\classes\trucks\addons\frame_addon_tank_long_derry_savior.xml	2800->22300	7840->18732
